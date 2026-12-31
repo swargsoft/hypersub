@@ -1,0 +1,49 @@
+{
+  "name": "@swargsoft/hypersub",
+  "version": "0.1.0",
+  "description": "Peer-to-peer subscription requests and approvals on the Pear / Holepunch stack.",
+  "type": "module",
+  "main": "index.js",
+  "author": "SwargSoft",
+  "license": "MIT",
+  "keywords": [
+    "hypercore",
+    "hyperbee",
+    "hyperswarm",
+    "p2p",
+    "subscription",
+    "pear",
+    "holepunch"
+  ],
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "src",
+    "index.js",
+    "HypersubOwner.js",
+    "HypersubRequester.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "bare tests/index.js"
+  },
+  "dependencies": {
+    "@swargsoft/hyperlytics": "^0.2.2",
+    "autobee": "2.2.2",
+    "b4a": "^1.9.0",
+    "compact-encoding": "^2.15.0",
+    "corestore": "^7.12.6",
+    "hyperbee": "^2.27.3",
+    "hypercore-crypto": "^3.6.1",
+    "hyperswarm": "^4.17.2",
+    "protomux": "^3.10.1",
+    "ready-resource": "^1.2.0",
+    "sodium-universal": "^5.0.0",
+    "z32": "^1.1.0"
+  },
+  "devDependencies": {
+    "@hyperswarm/testnet": "^3.1.4",
+    "brittle": "^3.19.1"
+  }
+}
